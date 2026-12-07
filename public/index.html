@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <title>TRACY ARCHIVE — 圆喜Tracy 个人声音舞台</title>
+  <meta name="description" content="圆喜Tracy 个人音乐网站 · 实时旋律声浪舞台、精选翻唱档案与唱吧榜单统计。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Layered Cinematic Photo Backdrop + Cover-Reactive Fluid Glow -->
+  <div class="photo-backdrop" aria-hidden="true">
+    <img id="scenePhotoA" class="scene-photo active" src="./assets/photos/bg_twilight.jpg" alt="" />
+    <img id="scenePhotoB" class="scene-photo" src="./assets/photos/bg_shore.jpg" alt="" />
+    <div class="photo-scrim"></div>
+  </div>
+  <canvas id="fluidBgCanvas" class="fluid-bg-canvas" aria-hidden="true"></canvas>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- NTS Broadcast Ticker + Minimalist Architectural Header -->
+  <header class="editorial-header">
+    <div class="ticker-strip" aria-hidden="true">
+      <div class="ticker-track">
+        <span>TRACY VOCAL ARCHIVE // CHANGBA EDITION</span>
+        <span>•</span>
+        <span>471 PUBLIC RECORDINGS</span>
+        <span>•</span>
+        <span>180,000+ LISTENS</span>
+        <span>•</span>
+        <span>CERTIFIED IDOL LEVEL 2</span>
+        <span>•</span>
+        <span>REAL-TIME MELODY SPECTRUM</span>
+        <span>•</span>
+        <span>TRACY VOCAL ARCHIVE // CHANGBA EDITION</span>
+        <span>•</span>
+        <span>471 PUBLIC RECORDINGS</span>
+        <span>•</span>
+        <span>180,000+ LISTENS</span>
+        <span>•</span>
+        <span>CERTIFIED IDOL LEVEL 2</span>
+        <span>•</span>
+        <span>REAL-TIME MELODY SPECTRUM</span>
+      </div>
+    </div>
+
+    <div class="header-bar">
+      <a href="#playerStage" class="brand-lockup" data-nav="playerStage">
+        <img id="artistAvatar" class="brand-thumb" src="./assets/photos/tracy_avatar.jpg" alt="圆喜Tracy" />
+        <div class="brand-text">
+          <span class="brand-title">TRACY / <span id="artistName">圆喜Tracy</span></span>
+          <span class="brand-meta" id="cardArtistGrade">当红偶像 2 级 · 471 WORKS</span>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="主导航">
+        <a href="#playerStage" class="h-link active" data-nav="playerStage">STAGE / 舞台</a>
+        <a href="#featured" class="h-link" data-nav="featured">RELEASES / 精选</a>
+        <a href="#charts" class="h-link" data-nav="charts">CHARTS / 榜单</a>
+        <a href="#catalog" class="h-link" data-nav="catalog">INDEX / 全集</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="sceneBtn" class="hairline-btn" type="button" title="切换背景照片">
+          <span id="sceneBtnLabel">SCENE: TWILIGHT</span>
+        </button>
+        <button id="vizModeBtn" class="hairline-btn" type="button" title="切换实时旋律声场">
+          <span class="pulse-dot" id="headerPulseDot"></span>
+          <span id="vizModeLabel">WAVE: AURORA</span>
+        </button>
+        <a id="changbaProfileBtn" href="https://changba.com/wap/index.php?s=nRe0YC3Ct7-GHE4aO6xGKQ" target="_blank" rel="noopener" class="hairline-btn">
+          <span>CHANGBA</span>
+          <svg viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <path d="M4.5 11.5L11.5 4.5M6 4.5H11.5V10" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 100vh Western Editorial Soundstage (Photo Backdrop + Compact Cover + Full-Width Melody Wave) -->
+    <section id="playerStage" class="soundstage">
+      <div class="kinetic-backdrop-type" id="kineticType" aria-hidden="true">
+        <span>TRACY</span>
+        <em>VOCAL</em>
+      </div>
+
+      <div class="soundstage-inner">
+        <div class="stage-columns">
+          <!-- Left Column: Artist Identity + Compact Track Unit + Studio Transport -->
+          <div class="stage-visual-col">
+            <!-- Singer Portrait Signature Badge -->
+            <div class="singer-badge-row">
+              <div class="singer-portrait-frame">
+                <img id="stageArtistPortrait" src="./assets/photos/tracy_avatar.jpg" alt="圆喜Tracy" />
+              </div>
+              <div class="singer-badge-text">
+                <span class="badge-kicker">CHANGBA COVER ARCHIVE · ID 14281667</span>
+                <div class="badge-name">圆喜 Tracy</div>
+                <div class="badge-sub" id="stageArtistGradeLine">当红偶像 2 级 · 6,492 歌友关注 · 18万+ 收听</div>
+              </div>
+            </div>
+
+            <!-- Compact Cover Unit (intentionally modest for cover tracks) -->
+            <div class="compact-now-card">
+              <div class="compact-artwork-wrap" id="artworkFrame">
+                <canvas id="radialVizCanvas" class="radial-canvas" width="220" height="220" aria-hidden="true"></canvas>
+                <div class="compact-sleeve">
+                  <img id="spotlightCover" src="./assets/photos/tracy_avatar.jpg" alt="当前翻唱封面" />
+                </div>
+              </div>
+
+              <div class="compact-track-meta">
+                <div class="track-kicker">
+                  <span class="eq-mini" id="spotlightEq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                  <span id="trackCatalogNo">NO. 001</span>
+                  <span>·</span>
+                  <span id="audioEnergyBadge">SIGNAL IDLE</span>
+                </div>
+                <h1 class="track-headline" id="spotlightTitle">载入曲目中...</h1>
+                <div class="track-byline">
+                  <span id="nowArtistLine">圆喜Tracy · 翻唱留声</span>
+                  <a id="spotlightChangbaLink" href="#" target="_blank" rel="noopener" class="ext-inline">
+                    CHANGBA ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Studio Transport & Scrubber -->
+            <div class="studio-transport">
+              <div class="transport-scrubber">
+                <div class="scrub-rail" id="stageProgressWrap" title="点击或拖动跳转进度">
+                  <div class="scrub-fill" id="stageProgressFill"></div>
+                </div>
+                <div class="scrub-meta">
+                  <span id="stageCurrentTime">00:00</span>
+                  <span class="scrub-status" id="spotlightStatus">STANDBY · PRESS PLAY</span>
+                  <span id="stageDuration">00:00</span>
+                </div>
+              </div>
+
+              <div class="transport-row">
+                <button id="stageModeBtn" class="mono-btn" type="button" title="切换播放模式">
+                  <span id="stageModeText">ORDER</span>
+                </button>
+
+                <div class="transport-core">
+                  <button id="stagePrevBtn" class="t-icon" type="button" title="上一首" aria-label="上一首">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                      <path d="M6 6h1.8v12H6zm3.5 6 8.5 6V6z" />
+                    </svg>
+                  </button>
+                  <button id="stagePlayBtn" class="t-play" type="button" title="播放 / 暂停" aria-label="播放或暂停">
+                    <svg id="stagePlayIcon" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                      <path d="M8 5.5v13l11-6.5z" />
+                    </svg>
+                  </button>
+                  <button id="stageNextBtn" class="t-icon" type="button" title="下一首" aria-label="下一首">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                      <path d="M16.2 6H18v12h-1.8zM6 18l8.5-6L6 6z" />
+                    </svg>
+                  </button>
+                </div>
+
+                <label class="studio-vol" title="音量">
+                  <span>VOL</span>
+                  <input id="stageVolumeSlider" type="range" min="0" max="1" step="0.02" value="0.9" aria-label="音量" />
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Open Hairline Editorial Desk (Liner Notes / Queue / Overview) -->
+          <div class="stage-editorial-col">
+            <div class="desk-tabs" role="tablist">
+              <button class="desk-tab active" data-pane="story" type="button">LINER NOTES / 手记</button>
+              <button class="desk-tab" data-pane="queue" type="button">QUEUE (<span id="queueCount">25</span>)</button>
+              <button class="desk-tab" data-pane="stats" type="button">OVERVIEW / 声量</button>
+            </div>
+
+            <div class="desk-body">
+              <div class="desk-pane active" id="paneStory">
+                <blockquote class="editorial-quote" id="spotlightNote">
+                  点击左侧播放按键，让海风与实时旋律声浪随音乐一同起伏。
+                </blockquote>
+
+                <div class="telemetry-tags" id="spotlightMetrics"></div>
+
+                <div class="sub-label">LISTENER ECHOES · 歌友评论摘录</div>
+                <div class="echo-list" id="spotlightComments"></div>
+              </div>
+
+              <div class="desk-pane" id="paneQueue">
+                <div class="queue-ledger" id="queueList"></div>
+              </div>
+
+              <div class="desk-pane" id="paneStats">
+                <div class="overview-numbers" id="quickStatsGrid"></div>
+                <div class="sub-label" style="margin-top:20px;">TOP BY HEAT · 唱吧热度前三</div>
+                <div id="quickTop3"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full-Width Real-Time Melody Waveform Panorama -->
+        <div class="panorama-wave-stage">
+          <div class="panorama-meta">
+            <span>REAL-TIME MELODY WAVEFORM · 实时旋律声浪</span>
+            <span id="waveFreqReadout">BASS 00 · VOCAL 00 · AIR 00</span>
+          </div>
+          <canvas id="waveVizCanvas" class="panorama-canvas" width="1280" height="150" aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Curated Compact Cover Releases -->
+    <section id="featured" class="archive-section">
+      <div class="container">
+        <div class="sec-bar">
+          <div>
+            <span class="sec-index">01 / CURATED COVERS</span>
+            <h2>站内精选翻唱 (<span id="playableCountBadge">25</span>)</h2>
+            <p>已缓存高清音频流，紧凑单曲索引排版，点击即刻在舞台演绎。</p>
+          </div>
+
+          <div class="tab-strip" id="featuredFilters" role="tablist">
+            <button class="strip-tab active" data-filter="all" type="button">ALL (<span id="allCountInline">25</span>)</button>
+            <button class="strip-tab" data-filter="top" type="button">SIGNATURE / 代表作</button>
+            <button class="strip-tab" data-filter="latest" type="button">LATEST / 新作</button>
+            <button class="strip-tab" data-filter="live" type="button">LIVE</button>
+            <button class="strip-tab" data-filter="duet" type="button">DUET / 合唱</button>
+          </div>
+        </div>
+
+        <div class="compact-release-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Honors & Billboard/Qobuz Editorial Charts -->
+    <section id="charts" class="archive-section bordered">
+      <div class="container">
+        <div class="sec-bar">
+          <div>
+            <span class="sec-index">02 / HONORS &amp; CHARTS</span>
+            <h2>荣誉里程碑与四维实力榜</h2>
+            <p>基于全部 471 首公开唱吧作品的真实声量统计，结合平台官方认证与 App 榜单档案。</p>
+          </div>
+        </div>
+
+        <div class="stat-ledger">
+          <div class="stat-col">
+            <strong id="kpiWorks">471</strong>
+            <span>PUBLIC WORKS · 公开作品</span>
+          </div>
+          <div class="stat-col">
+            <strong id="kpiListens">18万+</strong>
+            <span>TOTAL LISTENS · 累计收听</span>
+          </div>
+          <div class="stat-col">
+            <strong id="kpiFans">6,492</strong>
+            <span>FOLLOWERS · 歌友关注</span>
+          </div>
+          <div class="stat-col">
+            <strong id="kpiFlowers">24,296</strong>
+            <span>FLOWERS · 累计鲜花</span>
+          </div>
+          <div class="stat-col">
+            <strong id="kpiComments">28,011</strong>
+            <span>COMMENTS · 歌友留言</span>
+          </div>
+        </div>
+
+        <div class="plaques-row" id="honorsGrid"></div>
+
+        <div class="charts-columns">
+          <div class="ledger-block">
+            <div class="block-head">
+              <div>
+                <h3>THE TOP 10 · 作品四维风云榜</h3>
+                <p>实测全集 471 首数据排行</p>
+              </div>
+              <div class="tab-strip compact" id="chartTabs" role="tablist">
+                <button class="strip-tab active" data-chart="by_hot" type="button">热度</button>
+                <button class="strip-tab" data-chart="by_listen" type="button">收听</button>
+                <button class="strip-tab" data-chart="by_flower" type="button">鲜花</button>
+                <button class="strip-tab" data-chart="by_comment" type="button">热评</button>
+              </div>
+            </div>
+            <div class="chart-table" id="rankList"></div>
+          </div>
+
+          <div class="ledger-block">
+            <div class="block-head">
+              <div>
+                <h3>APP CHART ARCHIVE · 上榜记录</h3>
+                <p>全国榜 / 地区榜 / 分类榜历史档案</p>
+              </div>
+              <div class="block-actions">
+                <button id="addChartBtn" class="hairline-btn" type="button">+ ADD ENTRY</button>
+                <button id="exportChartsBtn" class="hairline-btn" type="button">EXPORT JSON</button>
+              </div>
+            </div>
+            <div class="ledger-note" id="appChartNotice"></div>
+            <div class="app-ledger" id="appChartList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Complete 471-Track Discography Index -->
+    <section id="catalog" class="archive-section">
+      <div class="container">
+        <div class="sec-bar">
+          <div>
+            <span class="sec-index">03 / COMPLETE DISCOGRAPHY</span>
+            <h2>全集作品索引 (<span id="catalogTotalCount">471</span>)</h2>
+            <p>按曲名、原唱标签或合唱搭档即时检索；站内收录曲目直接调起播放。</p>
+          </div>
+        </div>
+
+        <div class="index-controls">
+          <div class="index-search-box">
+            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+              <circle cx="8.8" cy="8.8" r="5.8" />
+              <path d="M13.2 13.2L17 17" />
+            </svg>
+            <input id="catalogSearch" type="search" placeholder="SEARCH TITLE, TAG, OR PARTNER (E.G. 单依纯 / LIVE / 合唱)..." />
+          </div>
+          <div class="index-filters">
+            <select id="catalogFilter" aria-label="筛选类型">
+              <option value="all">ALL WORKS</option>
+              <option value="playable">PLAYABLE ON SITE</option>
+              <option value="duet">DUETS / 合唱</option>
+              <option value="mv">MV VIDEO</option>
+              <option value="live">LIVE SESSIONS</option>
+            </select>
+            <select id="catalogSort" aria-label="排序方式">
+              <option value="default">LATEST FIRST</option>
+              <option value="listen">MOST LISTENED</option>
+              <option value="hot">HIGHEST HEAT</option>
+              <option value="flower">MOST FLOWERS</option>
+              <option value="comment">MOST COMMENTS</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="index-status" id="catalogShowing">LOADING ARCHIVE...</div>
+        <div class="discography-rows" id="catalogList"></div>
+
+        <div class="index-footer">
+          <button id="loadMoreCatalogBtn" class="hairline-btn lg" type="button" hidden>LOAD MORE WORKS</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-logo">TRACY VOCAL ARCHIVE · 圆喜Tracy</div>
+        <p class="footer-note">音频与数据采集自唱吧公开主页，仅作个人收藏试听与声音档案展示；版权归原词曲版权方及演唱者所有。</p>
+      </div>
+      <div class="footer-nav">
+        <a href="https://changba.com/wap/index.php?s=nRe0YC3Ct7-GHE4aO6xGKQ" target="_blank" rel="noopener">CHANGBA PROFILE ↗</a>
+        <a href="#playerStage">BACK TO STAGE ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bottom Persistent Studio Dock -->
+  <div class="studio-dock" id="playerDock" aria-label="悬浮播放控制台">
+    <div class="dock-rail" id="progressBarWrap" title="点击或拖动跳转进度">
+      <div class="dock-fill" id="progressFill"></div>
+    </div>
+    <div class="dock-inner">
+      <a href="#playerStage" class="dock-track" title="回到全屏舞台">
+        <img id="dockCover" src="./assets/photos/tracy_avatar.jpg" alt="封面" />
+        <div class="dock-meta">
+          <strong id="dockTitle">选择一首作品开始聆听</strong>
+          <span id="dockSub">圆喜Tracy</span>
+        </div>
+      </a>
+
+      <div class="dock-controls">
+        <button id="prevBtn" class="t-icon sm" type="button" title="上一首" aria-label="上一首">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M6 6h1.8v12H6zm3.5 6 8.5 6V6z" />
+          </svg>
+        </button>
+        <button id="playPauseBtn" class="t-play sm" type="button" title="播放 / 暂停" aria-label="播放或暂停">
+          <svg id="playPauseIcon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M8 5.5v13l11-6.5z" />
+          </svg>
+        </button>
+        <button id="nextBtn" class="t-icon sm" type="button" title="下一首" aria-label="下一首">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M16.2 6H18v12h-1.8zM6 18l8.5-6L6 6z" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="dock-right">
+        <span class="dock-time" id="timeDisplay">00:00 / 00:00</span>
+        <button id="modeBtn" class="mono-btn" type="button">ORDER</button>
+        <label class="studio-vol sm" title="音量">
+          <input id="volumeSlider" type="range" min="0" max="1" step="0.02" value="0.9" aria-label="音量" />
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <audio id="audioEl" preload="metadata" crossorigin="anonymous"></audio>
+
+  <div class="modal-backdrop" id="chartModal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-top">
+        <h3 id="modalTitle">ADD APP CHART RECORD · 录入上榜记录</h3>
+        <button id="closeModalBtn" class="t-icon sm" type="button" aria-label="关闭">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M5 5L15 15M15 5L5 15" />
+          </svg>
+        </button>
+      </div>
+      <form id="chartForm" class="modal-form">
+        <label>
+          <span>作品名称</span>
+          <input name="songname" type="text" required placeholder="例如：悲观生物学" />
+        </label>
+        <div class="modal-row">
+          <label>
+            <span>榜单类型</span>
+            <select name="board">
+              <option value="全国榜">全国榜</option>
+              <option value="地区/城市榜">地区/城市榜</option>
+              <option value="单曲榜">单曲榜</option>
+              <option value="飙升/热门榜">飙升/热门榜</option>
+              <option value="其他官方榜单">其他官方榜单</option>
+            </select>
+          </label>
+          <label>
+            <span>最高名次</span>
+            <input name="rank" type="text" required placeholder="例如：第 3 名 / Top 10" />
+          </label>
+        </div>
+        <div class="modal-row">
+          <label>
+            <span>上榜时间（选填）</span>
+            <input name="date" type="text" placeholder="例如：2024-08" />
+          </label>
+          <label>
+            <span>唱吧链接（选填）</span>
+            <input name="changba_url" type="url" placeholder="https://changba.com/s/..." />
+          </label>
+        </div>
+        <label>
+          <span>备注（选填）</span>
+          <input name="note" type="text" placeholder="如：连续 3 天在榜 / 地区日榜第 1" />
+        </label>
+        <div class="modal-btns">
+          <button type="button" id="cancelModalBtn" class="hairline-btn">CANCEL</button>
+          <button type="submit" class="solid-btn">SAVE RECORD</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

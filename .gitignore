@@ -1,0 +1,12 @@
+# Large media binaries live on sharded Cloudflare Pages packs, never in Git
+public/audio/
+public/assets/covers/
+pack_staging/
+
+# Tooling & runtime caches
+.wrangler/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

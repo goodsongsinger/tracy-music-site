@@ -1,0 +1,89 @@
+name: Daily Changba Sync & Cloudflare Pages Pack Migration
+
+on:
+  schedule:
+    # Daily at 04:00 UTC (12:00 UTC+8)
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: 'Number of pending songs to migrate in this run'
+        required: false
+        default: '25'
+      delay_seconds:
+        description: 'Delay between Changba requests (seconds)'
+        required: false
+        default: '2.5'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages-pack-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-and-deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Verify Cloudflare credentials
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "ERROR: Set CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID in GitHub repository Secrets."
+            exit 1
+          fi
+
+      - name: Check Changba new songs & migrate batch to Pages packs
+        env:
+          BATCH_SIZE: ${{ inputs.batch_size || '25' }}
+          REQ_DELAY: ${{ inputs.delay_seconds || '2.5' }}
+          PACK_PREFIX: ${{ vars.CF_PACK_PREFIX || format('tracy-{0}-pack', github.repository_owner) }}
+        run: |
+          python scripts/migrate_to_pages_packs.py \
+            --site-dir public \
+            --staging-dir pack_staging \
+            --pack-prefix "$PACK_PREFIX" \
+            --pack-capacity 80 \
+            --batch-size "$BATCH_SIZE" \
+            --delay "$REQ_DELAY" \
+            --deploy
+
+      - name: Commit updated catalog metadata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/
+          if git diff --cached --quiet; then
+            echo "No metadata changes to commit."
+          else
+            git commit -m "chore(sync): incremental Pages pack migration [skip ci]"
+            git push
+          fi
+
+      - name: Deploy main showcase site to Cloudflare Pages
+        env:
+          RAW_MAIN_PROJ: ${{ vars.CF_MAIN_PROJECT || format('tracy-{0}-site', github.repository_owner) }}
+        run: |
+          MAIN_PROJ=$(printf '%s' "$RAW_MAIN_PROJ" | tr '[:upper:]_' '[:lower:]-' | sed 's/[^a-z0-9-]/-/g; s/--*/-/g; s/^-//; s/-$//')
+          echo "Deploying main site to Pages project: $MAIN_PROJ"
+          npx --yes wrangler pages project create "$MAIN_PROJ" --production-branch main || true
+          npx --yes wrangler pages deploy ./public \
+            --project-name="$MAIN_PROJ" \
+            --branch=main \
+            --commit-dirty=true

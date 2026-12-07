@@ -1,0 +1,10 @@
+/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  X-Content-Type-Options: nosniff
+
+/data/*
+  Cache-Control: public, max-age=120, must-revalidate
+
+/assets/photos/*
+  Cache-Control: public, max-age=604800
