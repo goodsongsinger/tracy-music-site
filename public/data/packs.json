@@ -1,0 +1,39 @@
+{
+  "pack_capacity": 80,
+  "pack_prefix": "tracy-goodsongsinger-pack",
+  "packs": [
+    {
+      "pack_id": 1,
+      "project_name": "tracy-goodsongsinger-pack-1",
+      "base_url": "https://tracy-goodsongsinger-pack-1.pages.dev",
+      "sealed": false,
+      "track_ids": [
+        "uLHL_A4FLMVGYSkkYdWNHA",
+        "FipgOKZBnnmAoJuK7fuZ5g",
+        "1hVbw45G0Jbsfp8tNWN6LQ",
+        "gXKvZ5VLeyAfaMlioPahvQ",
+        "3lOMZkmd2uYAlQpgBZsNtw",
+        "5nOpE27-AkTs303WIRZP6w",
+        "BKntG8l7DV066NLNX2s5xg",
+        "FpuJ672KwV5tynBUufSorw",
+        "VY1PcogJfn1dSU-umN1JRQ",
+        "ZzgCdobS8Mpp9LnCUM43qg",
+        "ghGzA4cMUJHG9YjphOFyBw",
+        "eEx_bdC_ZBtVch8B1MeGAQ",
+        "t3ho3YfSFO82kSS9M1ZeZg",
+        "33i3ELo7XV0W9wNk7qn0UA",
+        "l1a3xS0aIoMqyeikaRF6WQ",
+        "XqcOX_qLoIdVOK1oSSRfLA",
+        "SU2xvfX3Yo7SxJfpHBUqbw",
+        "jQQKLfFvn7f711xigVojiQ",
+        "6snbMfJzu_eapX03jvqBqA",
+        "eExqb5yaLJ9vCrwDdZHFsA",
+        "nOXGrUXWSNMDBpOUtqNbBQ",
+        "2Pr4atAYxIHe4BdsH0uHbA",
+        "pBrhrYCZ3_RDp6cPgj-CwQ",
+        "GEj9OYX9wKkw7GsIrLgG6Q",
+        "MwbuZhugOL3lt-BtM2Fl7Q"
+      ]
+    }
+  ]
+}
