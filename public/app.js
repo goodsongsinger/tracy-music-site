@@ -13,7 +13,8 @@ const state = {
   charts: null,
   playableWorks: [],
   currentIndex: -1,
-  playMode: "order", // order | loop | shuffle
+  playMode: "shuffle", // order | loop | shuffle
+  pendingAutoPlay: false,
   vizMode: "aurora", // aurora | spectrum | pulse
   sceneMode: "twilight", // twilight | shore
   featuredFilter: "all",
@@ -561,7 +562,11 @@ function updateSpotlight(work) {
   extractPaletteFromImage(cover);
 
   el("spotlightEq").classList.toggle("active", isPlaying);
-  el("spotlightStatus").textContent = isPlaying ? "ON AIR · LIVE SPECTRUM" : "STANDBY · PRESS PLAY";
+  el("spotlightStatus").textContent = isPlaying
+    ? "ON AIR · LIVE SPECTRUM"
+    : state.pendingAutoPlay
+      ? "RANDOM READY · CLICK ANYWHERE TO PLAY"
+      : "STANDBY · PRESS PLAY";
   el("stagePlayIcon").outerHTML = isPlaying
     ? SVG_PAUSE_MAIN.replace("<svg ", '<svg id="stagePlayIcon" ')
     : SVG_PLAY_MAIN.replace("<svg ", '<svg id="stagePlayIcon" ');
@@ -869,16 +874,14 @@ function renderCatalog() {
   moreBtn.textContent = `LOAD MORE (${filtered.length - visible.length} REMAINING)`;
 }
 
-function playByIndex(idx) {
-  if (idx < 0 || idx >= state.playableWorks.length) return;
-  ensureAudioGraph();
+function cueTrackByIndex(idx) {
+  if (idx < 0 || idx >= state.playableWorks.length) return null;
   const work = state.playableWorks[idx];
   const audio = el("audioEl");
 
   state.currentIndex = idx;
   audio.src = audioSrc(work);
   audio.dataset.enworkid = work.enworkid;
-  audio.play().catch((err) => console.warn("Playback failed:", err));
 
   el("dockTitle").textContent = work.songname;
   el("dockSub").textContent = work.duet_partners?.length
@@ -887,12 +890,26 @@ function playByIndex(idx) {
   setImgWithFallback(el("dockCover"), coverSrc(work));
   syncPlaybackUI();
   updateSpotlight(work);
+  return work;
+}
+
+function playByIndex(idx) {
+  state.pendingAutoPlay = false;
+  ensureAudioGraph();
+  const work = cueTrackByIndex(idx);
+  if (!work) return;
+  el("audioEl")
+    .play()
+    .catch((err) => {
+      if (err?.name !== "NotAllowedError") console.warn("Playback failed:", err);
+    });
 }
 
 function playOrToggleById(enworkid) {
   const idx = state.playableWorks.findIndex((w) => w.enworkid === enworkid);
   if (idx === -1) return;
 
+  state.pendingAutoPlay = false;
   ensureAudioGraph();
   const audio = el("audioEl");
   if (audio.dataset.enworkid === enworkid) {
@@ -940,9 +957,11 @@ function bindPlayer() {
   const audio = el("audioEl");
 
   const toggleMain = () => {
+    state.pendingAutoPlay = false;
     ensureAudioGraph();
     if (!audio.src && state.playableWorks.length) {
-      playByIndex(0);
+      const idx = state.playMode === "shuffle" ? Math.floor(Math.random() * state.playableWorks.length) : 0;
+      playByIndex(idx);
       return;
     }
     if (audio.paused) audio.play().catch(() => {});
@@ -1135,17 +1154,81 @@ function bindUI() {
   });
 }
 
+function startRandomAutoPlay() {
+  const total = state.playableWorks.length;
+  if (!total) return;
+
+  el("modeBtn").textContent = "SHUFFLE";
+  el("stageModeText").textContent = "SHUFFLE";
+
+  const randomIdx = Math.floor(Math.random() * total);
+  if (!cueTrackByIndex(randomIdx)) return;
+
+  const audio = el("audioEl");
+  const armVisualizerOnGesture = () => {
+    const attach = () => {
+      ensureAudioGraph();
+      window.removeEventListener("pointerdown", attach, true);
+      window.removeEventListener("keydown", attach, true);
+    };
+    window.addEventListener("pointerdown", attach, { capture: true, once: true });
+    window.addEventListener("keydown", attach, { capture: true, once: true });
+  };
+
+  const unlockPendingOnGesture = () => {
+    state.pendingAutoPlay = true;
+    syncPlaybackUI();
+    const resume = (e) => {
+      window.removeEventListener("pointerdown", resume, true);
+      window.removeEventListener("keydown", resume, true);
+      if (!state.pendingAutoPlay) return;
+      state.pendingAutoPlay = false;
+      // If the user's first click targets another track, playback control, or external link, yield to that click.
+      if (
+        e?.target?.closest?.(
+          "[data-play], [data-qidx], #stagePlayBtn, #playPauseBtn, #artworkFrame, #stageNextBtn, #stagePrevBtn, #nextBtn, #prevBtn, a[href]"
+        )
+      ) {
+        return;
+      }
+      ensureAudioGraph();
+      audio.play().catch(() => {});
+      syncPlaybackUI();
+    };
+    window.addEventListener("pointerdown", resume, { capture: true, once: true });
+    window.addEventListener("keydown", resume, { capture: true, once: true });
+  };
+
+  const playPromise = audio.play();
+  if (playPromise && typeof playPromise.then === "function") {
+    playPromise
+      .then(() => {
+        state.pendingAutoPlay = false;
+        syncPlaybackUI();
+        armVisualizerOnGesture();
+      })
+      .catch(() => {
+        unlockPendingOnGesture();
+      });
+  } else {
+    armVisualizerOnGesture();
+  }
+}
+
 async function init() {
   try {
     await loadData();
     renderHeaderAndMetrics();
-    updateSpotlight(state.playableWorks[0] || state.works[0]);
+    if (!state.playableWorks.length) {
+      updateSpotlight(state.works[0]);
+    }
     renderFeatured();
     renderHonorsAndCharts();
     renderCatalog();
     bindPlayer();
     bindUI();
     startVisualLoop();
+    startRandomAutoPlay();
   } catch (err) {
     console.error(err);
     el("spotlightTitle").textContent = "数据加载失败";

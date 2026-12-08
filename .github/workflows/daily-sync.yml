@@ -2,8 +2,8 @@ name: Daily Changba Sync & Cloudflare Pages Pack Migration
 
 on:
   schedule:
-    # Daily at 04:00 UTC (12:00 UTC+8)
-    - cron: '0 4 * * *'
+    # Daily at 04:17 UTC (12:17 UTC+8, off top-of-hour :00 peak to avoid queue delays)
+    - cron: '17 4 * * *'
   workflow_dispatch:
     inputs:
       batch_size:
