@@ -2,6 +2,7 @@
   Access-Control-Allow-Origin: *
   Access-Control-Allow-Methods: GET, HEAD, OPTIONS
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, nofollow, noarchive
 
 /data/*
   Cache-Control: public, max-age=120, must-revalidate

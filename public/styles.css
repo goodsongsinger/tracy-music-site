@@ -1409,22 +1409,43 @@ select {
   gap: 16px;
 }
 
+.footer-copy {
+  max-width: 760px;
+}
+
 .footer-logo {
   font-family: var(--font-mono);
   font-size: 0.76rem;
   letter-spacing: 0.14em;
-  margin-bottom: 4px;
+  margin-bottom: 6px;
 }
 
 .footer-note {
   margin: 0;
   font-size: 0.76rem;
+  line-height: 1.65;
   color: var(--ink-dim);
+}
+
+.footer-takedown {
+  margin-top: 6px;
+  color: var(--ink-sub);
+}
+
+.footer-mail {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-mail:hover {
+  color: #fff;
 }
 
 .footer-nav {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 18px;
   font-family: var(--font-mono);
   font-size: 0.7rem;
   letter-spacing: 0.12em;
