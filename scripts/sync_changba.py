@@ -13,6 +13,7 @@ import json
 import re
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -28,12 +29,20 @@ HEADERS = {
 }
 
 
+def encode_url(url: str) -> str:
+    """Percent-encode non-ASCII characters in URL paths and queries for urllib."""
+    parts = urllib.parse.urlsplit(url)
+    path = urllib.parse.quote(parts.path, safe="/%:@!$&'()*+,;=-._~")
+    query = urllib.parse.quote(parts.query, safe="=&%:@!$'()*+,;/?-._~")
+    return urllib.parse.urlunsplit((parts.scheme, parts.netloc, path, query, parts.fragment))
+
+
 def fetch_bytes(url: str, referer: str | None = None, timeout: int = 25) -> bytes:
     """Fetch raw bytes from URL with gzip support."""
     req_headers = dict(HEADERS)
     if referer:
         req_headers["Referer"] = referer
-    req = urllib.request.Request(url, headers=req_headers)
+    req = urllib.request.Request(encode_url(url), headers=req_headers)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         raw = resp.read()
         if raw[:2] == b"\x1f\x8b" or resp.headers.get("Content-Encoding") == "gzip":
@@ -190,16 +199,24 @@ def fetch_work_detail_with_backoff(enworkid: str) -> dict | None:
     return None
 
 
-def download_file(url: str, dest: Path, referer: str | None = None) -> bool:
-    """Download binary asset cleanly if not already cached locally."""
+def download_file(url: str, dest: Path, referer: str | None = None, retries: int = 2) -> bool:
+    """Download binary asset cleanly if not already cached locally, retrying transient timeouts."""
     if dest.exists() and dest.stat().st_size > 1024:
         return True
     dest.parent.mkdir(parents=True, exist_ok=True)
-    data = fetch_bytes(url, referer=referer, timeout=45)
-    if len(data) < 1024:
-        return False
-    dest.write_bytes(data)
-    return True
+    for attempt in range(retries + 1):
+        try:
+            data = fetch_bytes(url, referer=referer, timeout=90)
+            if len(data) < 1024:
+                return False
+            dest.write_bytes(data)
+            return True
+        except (urllib.error.URLError, TimeoutError, OSError):
+            if attempt < retries:
+                time.sleep(2 * (attempt + 1))
+                continue
+            raise
+    return False
 
 
 def select_featured_works(works: list[dict], max_downloads: int) -> list[dict]:
