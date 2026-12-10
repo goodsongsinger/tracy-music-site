@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09 05:49:55",
+  "generated_at": "2026-12-10 05:58:57",
   "summary": {
     "total_works": 472,
-    "total_listens_catalog": 188549,
+    "total_listens_catalog": 188554,
     "total_listens_profile": "18万",
     "total_flowers": 24353,
     "total_comments": 28029,
@@ -103,7 +103,7 @@
         "ismv": false,
         "cover_url": "https://aliimg.changba.com/cache/photo/82478800-2a5f-449c-87ce-65e711ce6948_640_640.jpg",
         "changba_url": "https://changba.com/s/NW96JayZ6v2uQLQlpqDPQA",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "5ke6XL7_sFVGYUf6ZJ8orw",
@@ -129,7 +129,7 @@
         "ismv": false,
         "cover_url": "https://aliimg.changba.com/cache/photo/66420d44-4adc-42e9-bb06-8bc77cb45140_640_640.jpg",
         "changba_url": "https://changba.com/s/mbC5qgyeoXDGGOp_h2Qm_w",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "MwbuZhugOL3lt-BtM2Fl7Q",
@@ -261,7 +261,7 @@
         "ismv": false,
         "cover_url": "https://aliimg.changba.com/cache/photo/82478800-2a5f-449c-87ce-65e711ce6948_640_640.jpg",
         "changba_url": "https://changba.com/s/NW96JayZ6v2uQLQlpqDPQA",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "5ke6XL7_sFVGYUf6ZJ8orw",
@@ -393,7 +393,7 @@
         "ismv": false,
         "cover_url": "https://aliimg.changba.com/cache/photo/66420d44-4adc-42e9-bb06-8bc77cb45140_640_640.jpg",
         "changba_url": "https://changba.com/s/mbC5qgyeoXDGGOp_h2Qm_w",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "GEj9OYX9wKkw7GsIrLgG6Q",
@@ -460,7 +460,7 @@
         "ismv": false,
         "cover_url": "https://aliimg.changba.com/cache/photo/66420d44-4adc-42e9-bb06-8bc77cb45140_640_640.jpg",
         "changba_url": "https://changba.com/s/mbC5qgyeoXDGGOp_h2Qm_w",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "jQQKLfFvn7f711xigVojiQ",
@@ -499,7 +499,7 @@
         "ismv": false,
         "cover_url": "https://aliimg.changba.com/cache/photo/82478800-2a5f-449c-87ce-65e711ce6948_640_640.jpg",
         "changba_url": "https://changba.com/s/NW96JayZ6v2uQLQlpqDPQA",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "_x4MDWGpZ3w63u_pI9Xxlg",
@@ -538,7 +538,7 @@
         "ismv": false,
         "cover_url": "https://aliimg.changba.com/cache/photo/019e696d-b489-42d5-8e5c-b51165656834_640_640.jpg",
         "changba_url": "https://changba.com/s/9urmKFOEBi7dLu1O6TYV2Q",
-        "playable": false
+        "playable": true
       }
     ]
   },
