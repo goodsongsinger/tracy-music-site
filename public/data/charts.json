@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11 05:54:43",
+  "generated_at": "2026-12-12 05:44:21",
   "summary": {
     "total_works": 472,
-    "total_listens_catalog": 188560,
+    "total_listens_catalog": 188572,
     "total_listens_profile": "18万",
-    "total_flowers": 24355,
-    "total_comments": 28038,
+    "total_flowers": 24361,
+    "total_comments": 28040,
     "total_forwards": 5095,
     "mv_works_count": 2,
-    "fans_count": 6492,
+    "fans_count": 6493,
     "singer_grade": "当红偶像2级",
     "star_level": 6
   },
@@ -64,7 +64,7 @@
         "ismv": false,
         "cover_url": "https://aliimg.changba.com/cache/photo/4153f1ca-5e00-411f-a3c7-0f20d34c32ba_640_640.jpg",
         "changba_url": "https://changba.com/s/4_-G-khErlUhfjWQN7HrJA",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "GEj9OYX9wKkw7GsIrLgG6Q",
@@ -235,7 +235,7 @@
         "ismv": false,
         "cover_url": "https://aliimg.changba.com/cache/photo/4153f1ca-5e00-411f-a3c7-0f20d34c32ba_640_640.jpg",
         "changba_url": "https://changba.com/s/4_-G-khErlUhfjWQN7HrJA",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "B1i5JBWboQyEwKGwrm5cTQ",
@@ -328,7 +328,7 @@
         "ismv": false,
         "cover_url": "https://aliimg.changba.com/cache/photo/4153f1ca-5e00-411f-a3c7-0f20d34c32ba_640_640.jpg",
         "changba_url": "https://changba.com/s/4_-G-khErlUhfjWQN7HrJA",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "jQQKLfFvn7f711xigVojiQ",
@@ -553,10 +553,10 @@
       "title": "18万 累计收听",
       "category": "平台累计热度里程碑",
       "source": "唱吧公开个人主页",
-      "detail": "全部 472 首公开作品在公开数据中合计 24,355 朵鲜花、28,038 条评论"
+      "detail": "全部 472 首公开作品在公开数据中合计 24,361 朵鲜花、28,040 条评论"
     },
     {
-      "title": "6,492 位歌友关注",
+      "title": "6,493 位歌友关注",
       "category": "唱吧歌友社区影响力",
       "source": "唱吧公开个人主页",
       "detail": "多首合唱及 Live 翻唱作品单曲评论超 300 条（最高《孤雏》539 条评论）"
