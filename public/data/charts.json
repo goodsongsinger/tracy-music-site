@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19 04:52:02",
+  "generated_at": "2026-12-20 04:52:57",
   "summary": {
     "total_works": 473,
-    "total_listens_catalog": 188697,
+    "total_listens_catalog": 188719,
     "total_listens_profile": "18万",
-    "total_flowers": 24410,
-    "total_comments": 28071,
+    "total_flowers": 24414,
+    "total_comments": 28078,
     "total_forwards": 5096,
     "mv_works_count": 2,
     "fans_count": 6493,
@@ -525,7 +525,7 @@
         "ismv": false,
         "cover_url": "https://aliimg.changba.com/cache/photo/988102287_640_640.jpg",
         "changba_url": "https://changba.com/s/S9Ne3JmrmIjyQJboXTFbdw",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "9urmKFOEBi7dLu1O6TYV2Q",
@@ -553,7 +553,7 @@
       "title": "18万 累计收听",
       "category": "平台累计热度里程碑",
       "source": "唱吧公开个人主页",
-      "detail": "全部 473 首公开作品在公开数据中合计 24,410 朵鲜花、28,071 条评论"
+      "detail": "全部 473 首公开作品在公开数据中合计 24,414 朵鲜花、28,078 条评论"
     },
     {
       "title": "6,493 位歌友关注",
