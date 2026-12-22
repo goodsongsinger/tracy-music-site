@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21 05:09:54",
+  "generated_at": "2026-12-22 05:03:41",
   "summary": {
     "total_works": 473,
-    "total_listens_catalog": 188727,
+    "total_listens_catalog": 188732,
     "total_listens_profile": "18万",
     "total_flowers": 24415,
-    "total_comments": 28086,
+    "total_comments": 28088,
     "total_forwards": 5096,
     "mv_works_count": 2,
     "fans_count": 6493,
@@ -90,7 +90,7 @@
         "ismv": true,
         "cover_url": "http://qiniuuwmp3.changba.com/672464286_thumb.jpg",
         "changba_url": "https://changba.com/s/B1i5JBWboQyEwKGwrm5cTQ",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "NW96JayZ6v2uQLQlpqDPQA",
@@ -248,7 +248,7 @@
         "ismv": true,
         "cover_url": "http://qiniuuwmp3.changba.com/672464286_thumb.jpg",
         "changba_url": "https://changba.com/s/B1i5JBWboQyEwKGwrm5cTQ",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "NW96JayZ6v2uQLQlpqDPQA",
@@ -315,7 +315,7 @@
         "ismv": true,
         "cover_url": "http://qiniuuwmp3.changba.com/672464286_thumb.jpg",
         "changba_url": "https://changba.com/s/B1i5JBWboQyEwKGwrm5cTQ",
-        "playable": false
+        "playable": true
       },
       {
         "enworkid": "4_-G-khErlUhfjWQN7HrJA",
@@ -553,7 +553,7 @@
       "title": "18万 累计收听",
       "category": "平台累计热度里程碑",
       "source": "唱吧公开个人主页",
-      "detail": "全部 473 首公开作品在公开数据中合计 24,415 朵鲜花、28,086 条评论"
+      "detail": "全部 473 首公开作品在公开数据中合计 24,415 朵鲜花、28,088 条评论"
     },
     {
       "title": "6,493 位歌友关注",
