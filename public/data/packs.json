@@ -358,7 +358,7 @@
       "pack_id": 5,
       "project_name": "tracy-goodsongsinger-pack-5",
       "base_url": "https://tracy-goodsongsinger-pack-5.pages.dev",
-      "sealed": false,
+      "sealed": true,
       "track_ids": [
         "2yshWAeKkurvcmrwD0Y-8w",
         "j9P-nsMl_RPba9aVtgRraA",
@@ -438,7 +438,25 @@
         "95CpbUg9iYJIIv9FmXyPuw",
         "EHo79n81042MEIF3ba2m8Q",
         "bg0P_RDgp9tzRw4oSxrpDQ",
-        "8Lw-978yx2J6prPDsQVhuA"
+        "8Lw-978yx2J6prPDsQVhuA",
+        "3XpuSOU7DF9AG3IolTQi6w"
+      ]
+    },
+    {
+      "pack_id": 6,
+      "project_name": "tracy-goodsongsinger-pack-6",
+      "base_url": "https://tracy-goodsongsinger-pack-6.pages.dev",
+      "sealed": false,
+      "track_ids": [
+        "ptx7yPHSiQusltFAIqemhg",
+        "TKot-GXFgUZnG4WXAtF-ZQ",
+        "CTHje2ZE7H2bNB8jZYM6uw",
+        "iWd2Gly2U2V2tGPHdWs4mw",
+        "1NloJxBHm1hAfMSqYvmaPQ",
+        "70RMqCIdpQu_vpZPZEgjuA",
+        "0oCc7cMU0N3IJuI0-eshQw",
+        "soIvvmoYGsS-x6QsDPhptA",
+        "ZoWXRzLZ6GFKw8XivREtzg"
       ]
     }
   ]
