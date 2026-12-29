@@ -91,7 +91,7 @@
     "songname": "最难得",
     "description": "万般皆无常，相伴最难得。",
     "cover_url": "https://aliimg.changba.com/cache/photo/549e95b2-8b00-47b5-b865-1e0dba6515f7_640_640.jpg",
-    "listennum": 64,
+    "listennum": 65,
     "flowernum": 81,
     "forwardnum": 2,
     "commentnum": 34,
@@ -312,7 +312,7 @@
     "songname": "终身孤独【Live】",
     "description": "我该找谁倾诉……#单依纯##人生感悟标签#",
     "cover_url": "https://aliimg.changba.com/cache/photo/482f7cfe-4b61-49a1-a235-3b4f9780a401_640_640.jpg",
-    "listennum": 50,
+    "listennum": 51,
     "flowernum": 36,
     "forwardnum": 0,
     "commentnum": 13,
@@ -16989,11 +16989,11 @@
     "songname": "你在我心上",
     "description": "来首催眠曲~",
     "cover_url": "https://aliimg.changba.com/cache/photo/988102287_640_640.jpg",
-    "listennum": 30,
+    "listennum": 31,
     "flowernum": 6,
     "forwardnum": 0,
     "commentnum": 6,
-    "hotnum": 9.0,
+    "hotnum": 9.1,
     "ismv": false,
     "is_duet": false,
     "duet_partners": [],
@@ -17636,12 +17636,12 @@
       }
     ],
     "collection": "archive",
-    "file_size_bytes": 4021647,
-    "audio_filename": "413_出卖【伴奏-张文提供】_3XpuSO.mp3",
-    "pack_id": 5,
     "audio_url": "https://tracy-goodsongsinger-pack-5.pages.dev/audio/413_出卖【伴奏-张文提供】_3XpuSO.mp3",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-5.pages.dev/covers/3XpuSOU7DF9AG3IolTQi6w.jpg",
+    "pack_id": 5,
+    "audio_filename": "413_出卖【伴奏-张文提供】_3XpuSO.mp3",
     "cover_filename": "3XpuSOU7DF9AG3IolTQi6w.jpg",
-    "pack_cover_url": "https://tracy-goodsongsinger-pack-5.pages.dev/covers/3XpuSOU7DF9AG3IolTQi6w.jpg"
+    "file_size_bytes": 4021647
   },
   {
     "index": 414,
@@ -17679,12 +17679,12 @@
       }
     ],
     "collection": "archive",
-    "file_size_bytes": 3224181,
-    "audio_filename": "414_想得太远_ptx7yP.mp3",
-    "pack_id": 6,
     "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/414_想得太远_ptx7yP.mp3",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/ptx7yPHSiQusltFAIqemhg.jpg",
+    "pack_id": 6,
+    "audio_filename": "414_想得太远_ptx7yP.mp3",
     "cover_filename": "ptx7yPHSiQusltFAIqemhg.jpg",
-    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/ptx7yPHSiQusltFAIqemhg.jpg"
+    "file_size_bytes": 3224181
   },
   {
     "index": 415,
@@ -17722,12 +17722,12 @@
       }
     ],
     "collection": "archive",
-    "file_size_bytes": 5158496,
-    "audio_filename": "415_山口百惠【立体声】_TKot-G.mp3",
-    "pack_id": 6,
     "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/415_山口百惠【立体声】_TKot-G.mp3",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/TKot-GXFgUZnG4WXAtF-ZQ.jpg",
+    "pack_id": 6,
+    "audio_filename": "415_山口百惠【立体声】_TKot-G.mp3",
     "cover_filename": "TKot-GXFgUZnG4WXAtF-ZQ.jpg",
-    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/TKot-GXFgUZnG4WXAtF-ZQ.jpg"
+    "file_size_bytes": 5158496
   },
   {
     "index": 416,
@@ -17765,12 +17765,12 @@
       }
     ],
     "collection": "archive",
-    "file_size_bytes": 3638378,
-    "audio_filename": "416_借过_CTHje2.mp3",
-    "pack_id": 6,
     "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/416_借过_CTHje2.mp3",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/CTHje2ZE7H2bNB8jZYM6uw.jpg",
+    "pack_id": 6,
+    "audio_filename": "416_借过_CTHje2.mp3",
     "cover_filename": "CTHje2ZE7H2bNB8jZYM6uw.jpg",
-    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/CTHje2ZE7H2bNB8jZYM6uw.jpg"
+    "file_size_bytes": 3638378
   },
   {
     "index": 417,
@@ -17808,12 +17808,12 @@
       }
     ],
     "collection": "archive",
-    "file_size_bytes": 3608703,
-    "audio_filename": "417_双冠军_iWd2Gl.mp3",
-    "pack_id": 6,
     "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/417_双冠军_iWd2Gl.mp3",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/iWd2Gly2U2V2tGPHdWs4mw.jpg",
+    "pack_id": 6,
+    "audio_filename": "417_双冠军_iWd2Gl.mp3",
     "cover_filename": "iWd2Gly2U2V2tGPHdWs4mw.jpg",
-    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/iWd2Gly2U2V2tGPHdWs4mw.jpg"
+    "file_size_bytes": 3608703
   },
   {
     "index": 418,
@@ -17851,12 +17851,12 @@
       }
     ],
     "collection": "archive",
-    "file_size_bytes": 3921755,
-    "audio_filename": "418_大会堂演奏厅【立体声】_1NloJx.mp3",
-    "pack_id": 6,
     "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/418_大会堂演奏厅【立体声】_1NloJx.mp3",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/1NloJxBHm1hAfMSqYvmaPQ.jpg",
+    "pack_id": 6,
+    "audio_filename": "418_大会堂演奏厅【立体声】_1NloJx.mp3",
     "cover_filename": "1NloJxBHm1hAfMSqYvmaPQ.jpg",
-    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/1NloJxBHm1hAfMSqYvmaPQ.jpg"
+    "file_size_bytes": 3921755
   },
   {
     "index": 419,
@@ -18005,12 +18005,12 @@
       }
     ],
     "collection": "archive",
-    "file_size_bytes": 3436504,
-    "audio_filename": "422_傻女_70RMqC.mp3",
-    "pack_id": 6,
     "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/422_傻女_70RMqC.mp3",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/70RMqCIdpQu_vpZPZEgjuA.jpg",
+    "pack_id": 6,
+    "audio_filename": "422_傻女_70RMqC.mp3",
     "cover_filename": "70RMqCIdpQu_vpZPZEgjuA.jpg",
-    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/70RMqCIdpQu_vpZPZEgjuA.jpg"
+    "file_size_bytes": 3436504
   },
   {
     "index": 423,
@@ -18048,12 +18048,12 @@
       }
     ],
     "collection": "archive",
-    "file_size_bytes": 4350163,
-    "audio_filename": "423_月半小夜曲【立体声】_0oCc7c.mp3",
-    "pack_id": 6,
     "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/423_月半小夜曲【立体声】_0oCc7c.mp3",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/0oCc7cMU0N3IJuI0-eshQw.jpg",
+    "pack_id": 6,
+    "audio_filename": "423_月半小夜曲【立体声】_0oCc7c.mp3",
     "cover_filename": "0oCc7cMU0N3IJuI0-eshQw.jpg",
-    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/0oCc7cMU0N3IJuI0-eshQw.jpg"
+    "file_size_bytes": 4350163
   },
   {
     "index": 424,
@@ -18081,12 +18081,12 @@
       }
     ],
     "collection": "archive",
-    "file_size_bytes": 3407247,
-    "audio_filename": "424_女皇_soIvvm.mp3",
-    "pack_id": 6,
     "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/424_女皇_soIvvm.mp3",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/soIvvmoYGsS-x6QsDPhptA.jpg",
+    "pack_id": 6,
+    "audio_filename": "424_女皇_soIvvm.mp3",
     "cover_filename": "soIvvmoYGsS-x6QsDPhptA.jpg",
-    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/soIvvmoYGsS-x6QsDPhptA.jpg"
+    "file_size_bytes": 3407247
   },
   {
     "index": 425,
@@ -18124,18 +18124,18 @@
       }
     ],
     "collection": "archive",
-    "file_size_bytes": 4096879,
-    "audio_filename": "425_告解_ZoWXRz.mp3",
-    "pack_id": 6,
     "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/425_告解_ZoWXRz.mp3",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/ZoWXRzLZ6GFKw8XivREtzg.jpg",
+    "pack_id": 6,
+    "audio_filename": "425_告解_ZoWXRz.mp3",
     "cover_filename": "ZoWXRzLZ6GFKw8XivREtzg.jpg",
-    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/ZoWXRzLZ6GFKw8XivREtzg.jpg"
+    "file_size_bytes": 4096879
   },
   {
     "index": 426,
     "enworkid": "ASR-rE5U2AJaiVXjcGjYkA",
     "songname": "有只雀仔【MISS.Q】",
-    "description": "",
+    "description": "来听听我唱的《有只雀仔【MISS.Q】》，击败了全国85%的人",
     "cover_url": "https://aliimg.changba.com/cache/photo/988102287_640_640.jpg",
     "listennum": 71,
     "flowernum": 1,
@@ -18146,17 +18146,39 @@
     "is_duet": true,
     "duet_partners": [],
     "changba_url": "https://changba.com/s/ASR-rE5U2AJaiVXjcGjYkA",
-    "status": "external",
+    "status": "playable",
     "local_audio": null,
     "local_cover": null,
-    "featured_comments": [],
-    "collection": "archive"
+    "featured_comments": [
+      {
+        "nickname": "Toyuka",
+        "content": "正，哩首歌咁好听，学下先。",
+        "time": "2019-03-18"
+      },
+      {
+        "nickname": "柚子茶小姐",
+        "content": "太好听啦.....❤️",
+        "time": "2018-07-14"
+      },
+      {
+        "nickname": "menuu",
+        "content": "好听",
+        "time": "2015-08-09"
+      }
+    ],
+    "collection": "archive",
+    "file_size_bytes": 3171518,
+    "audio_filename": "426_有只雀仔【MISS.Q】_ASR-rE.mp3",
+    "pack_id": 6,
+    "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/426_有只雀仔【MISS.Q】_ASR-rE.mp3",
+    "cover_filename": "ASR-rE5U2AJaiVXjcGjYkA.jpg",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/ASR-rE5U2AJaiVXjcGjYkA.jpg"
   },
   {
     "index": 427,
     "enworkid": "YD8CkcN4lkC6J-cwtyMcUg",
     "songname": "月亮说",
-    "description": "",
+    "description": "来听听我唱的《月亮说》，击败了全国85%的人",
     "cover_url": "https://aliimg.changba.com/cache/photo/988102287_640_640.jpg",
     "listennum": 56,
     "flowernum": 4,
@@ -18167,17 +18189,39 @@
     "is_duet": false,
     "duet_partners": [],
     "changba_url": "https://changba.com/s/YD8CkcN4lkC6J-cwtyMcUg",
-    "status": "external",
+    "status": "playable",
     "local_audio": null,
     "local_cover": null,
-    "featured_comments": [],
-    "collection": "archive"
+    "featured_comments": [
+      {
+        "nickname": "澜都拦不住",
+        "content": "又刷到一首你唱过的歌👍👍👍温柔演绎，感觉旋律很熟悉",
+        "time": "06-25"
+      },
+      {
+        "nickname": "豆👯豆",
+        "content": "新歌求支持 求免费花花",
+        "time": "2015-04-15"
+      },
+      {
+        "nickname": "淘气小笨猫",
+        "content": "攒下，希望回访，",
+        "time": "2015-04-15"
+      }
+    ],
+    "collection": "archive",
+    "file_size_bytes": 3635453,
+    "audio_filename": "427_月亮说_YD8Ckc.mp3",
+    "pack_id": 6,
+    "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/427_月亮说_YD8Ckc.mp3",
+    "cover_filename": "YD8CkcN4lkC6J-cwtyMcUg.jpg",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/YD8CkcN4lkC6J-cwtyMcUg.jpg"
   },
   {
     "index": 428,
     "enworkid": "CSfZBWcLldHUz5UJ8gZ2Ug",
     "songname": "开笼雀",
-    "description": "",
+    "description": "来听听我唱的《开笼雀》，击败了全国100%的人",
     "cover_url": "https://aliimg.changba.com/cache/photo/988102287_640_640.jpg",
     "listennum": 34,
     "flowernum": 8,
@@ -18188,17 +18232,39 @@
     "is_duet": false,
     "duet_partners": [],
     "changba_url": "https://changba.com/s/CSfZBWcLldHUz5UJ8gZ2Ug",
-    "status": "external",
+    "status": "playable",
     "local_audio": null,
     "local_cover": null,
-    "featured_comments": [],
-    "collection": "archive"
+    "featured_comments": [
+      {
+        "nickname": "还是来耍耍",
+        "content": "好好听",
+        "time": "2016-11-13"
+      },
+      {
+        "nickname": "UncleFong",
+        "content": "不是一般的好听！",
+        "time": "2015-06-10"
+      },
+      {
+        "nickname": "圆喜Tracy",
+        "content": "来听听我唱的《开笼雀》，击败了全国100%的人",
+        "time": "2015-04-11"
+      }
+    ],
+    "collection": "archive",
+    "file_size_bytes": 3725732,
+    "audio_filename": "428_开笼雀_CSfZBW.mp3",
+    "pack_id": 6,
+    "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/428_开笼雀_CSfZBW.mp3",
+    "cover_filename": "CSfZBWcLldHUz5UJ8gZ2Ug.jpg",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/CSfZBWcLldHUz5UJ8gZ2Ug.jpg"
   },
   {
     "index": 429,
     "enworkid": "ys9MaokB5I2sB5YZAmOZBA",
     "songname": "这么近这么远 容祖儿【原版伴奏】",
-    "description": "",
+    "description": "新年要有容祖儿的陪伴~",
     "cover_url": "https://aliimg.changba.com/cache/photo/988102287_640_640.jpg",
     "listennum": 91,
     "flowernum": 6,
@@ -18209,17 +18275,39 @@
     "is_duet": false,
     "duet_partners": [],
     "changba_url": "https://changba.com/s/ys9MaokB5I2sB5YZAmOZBA",
-    "status": "external",
+    "status": "playable",
     "local_audio": null,
     "local_cover": null,
-    "featured_comments": [],
-    "collection": "archive"
+    "featured_comments": [
+      {
+        "nickname": "Vivian ᥫᩣ暫離",
+        "content": "牛来学嘢了😁😁",
+        "time": "2017-06-05"
+      },
+      {
+        "nickname": "🌀麻辣鬼🔺",
+        "content": "好",
+        "time": "2016-09-12"
+      },
+      {
+        "nickname": "肖熠。🎼",
+        "content": "高潮迭起，你毅力惊人转换音阶，有空就来听听",
+        "time": "2015-10-03"
+      }
+    ],
+    "collection": "archive",
+    "file_size_bytes": 4782751,
+    "audio_filename": "429_这么近这么远 容祖儿【原版伴奏】_ys9Mao.mp3",
+    "pack_id": 6,
+    "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/429_这么近这么远 容祖儿【原版伴奏】_ys9Mao.mp3",
+    "cover_filename": "ys9MaokB5I2sB5YZAmOZBA.jpg",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/ys9MaokB5I2sB5YZAmOZBA.jpg"
   },
   {
     "index": 430,
     "enworkid": "2ORghURkMyO-7yQuURbvfQ",
     "songname": "我用所有报答爱现场版",
-    "description": "",
+    "description": "致敬昨晚被淘汰的张靓颖😭最后飙高音还是海豚音好听…献丑了",
     "cover_url": "https://aliimg.changba.com/cache/photo/988102287_640_640.jpg",
     "listennum": 89,
     "flowernum": 1,
@@ -18233,14 +18321,30 @@
     "status": "external",
     "local_audio": null,
     "local_cover": null,
-    "featured_comments": [],
+    "featured_comments": [
+      {
+        "nickname": "大沙弥",
+        "content": "厉害了，这首歌是我喜欢张靓颖的理由",
+        "time": "2017-06-11"
+      },
+      {
+        "nickname": "topman1982",
+        "content": "气息、情感以及真假音的转换完美！",
+        "time": "2015-06-02"
+      },
+      {
+        "nickname": "🎨小童童最淑女",
+        "content": "来听了喔",
+        "time": "2015-02-25"
+      }
+    ],
     "collection": "archive"
   },
   {
     "index": 431,
     "enworkid": "s6dxO29Cenr2SMlVNnuCNA",
     "songname": "墙纸【立体声】",
-    "description": "",
+    "description": "来听听我唱的《墙纸【立体声】》.",
     "cover_url": "https://aliimg.changba.com/cache/photo/988102287_640_640.jpg",
     "listennum": 47,
     "flowernum": 2,
@@ -18254,14 +18358,30 @@
     "status": "external",
     "local_audio": null,
     "local_cover": null,
-    "featured_comments": [],
+    "featured_comments": [
+      {
+        "nickname": "大均928",
+        "content": "[Жs/15/9.gif]",
+        "time": "2017-04-15"
+      },
+      {
+        "nickname": "喜喜1208",
+        "content": "去中国好声音吧",
+        "time": "2014-08-23"
+      },
+      {
+        "nickname": "走音高达",
+        "content": "想唱歌了…",
+        "time": "2014-08-16"
+      }
+    ],
     "collection": "archive"
   },
   {
     "index": 432,
     "enworkid": "CC4tuC5N2NaIgO1VSeq90w",
     "songname": "为你我受冷风吹",
-    "description": "",
+    "description": "来听听我唱的《为你我受冷风吹》.",
     "cover_url": "https://aliimg.changba.com/cache/photo/988102287_640_640.jpg",
     "listennum": 250,
     "flowernum": 18,
@@ -18275,14 +18395,30 @@
     "status": "external",
     "local_audio": null,
     "local_cover": null,
-    "featured_comments": [],
+    "featured_comments": [
+      {
+        "nickname": "三水乐哥哥",
+        "content": "时间的流逝，这首四年前的重唱，比第一次的演唱更具深情演绎中，喜儿🌹🌹🎉🎉👍👍",
+        "time": "2018-05-19"
+      },
+      {
+        "nickname": "三水乐哥哥",
+        "content": "把你的好声音深刻脑海，然后甜甜的进入梦里😍😍",
+        "time": "2017-06-09"
+      },
+      {
+        "nickname": "我爱电脑火焰",
+        "content": "过来留个小脚印😺",
+        "time": "2017-06-04"
+      }
+    ],
     "collection": "archive"
   },
   {
     "index": 433,
     "enworkid": "cyTTx9iJPKysfFEm2CHTAA",
     "songname": "假如让你吻下去",
-    "description": "",
+    "description": "来听听我唱的《假如让你吻下去》,击败了全国45%的人.",
     "cover_url": "https://aliimg.changba.com/cache/photo/988102287_640_640.jpg",
     "listennum": 78,
     "flowernum": 1,
@@ -18296,14 +18432,30 @@
     "status": "external",
     "local_audio": null,
     "local_cover": null,
-    "featured_comments": [],
+    "featured_comments": [
+      {
+        "nickname": "三水乐哥哥",
+        "content": "听咁多首，尼首唱得最不经意的一首☺☺ ",
+        "time": "2017-06-15"
+      },
+      {
+        "nickname": "塵世迷途一書僮",
+        "content": "好彩唱之前沒聽過妳唱😝",
+        "time": "2016-08-10"
+      },
+      {
+        "nickname": "＆多云转晴天＆",
+        "content": "我很喜欢",
+        "time": "2014-08-03"
+      }
+    ],
     "collection": "archive"
   },
   {
     "index": 434,
     "enworkid": "Hx88ZOMVwUnpQBj0fNJ5Yw",
     "songname": "习惯失恋【原版伴奏】",
-    "description": "",
+    "description": "来听听我唱的《习惯失恋【原版伴奏】》.",
     "cover_url": "https://aliimg.changba.com/cache/photo/988102287_640_640.jpg",
     "listennum": 142,
     "flowernum": 3,
@@ -18317,14 +18469,25 @@
     "status": "external",
     "local_audio": null,
     "local_cover": null,
-    "featured_comments": [],
+    "featured_comments": [
+      {
+        "nickname": "DayT😊＇＇Daisy🌸",
+        "content": "14年那会你就唱了这歌😂",
+        "time": "2018-12-17"
+      },
+      {
+        "nickname": "圆喜Tracy",
+        "content": "来听听我唱的《习惯失恋【原版伴奏】》. ",
+        "time": "2014-07-31"
+      }
+    ],
     "collection": "archive"
   },
   {
     "index": 435,
     "enworkid": "9NyXvf-ohehOpcU195o9rA",
     "songname": "痛爱",
-    "description": "",
+    "description": "不用耳麦是这个效果的，感觉声音更真实！",
     "cover_url": "https://aliimg.changba.com/cache/photo/988102287_640_640.jpg",
     "listennum": 281,
     "flowernum": 5,
@@ -18335,11 +18498,33 @@
     "is_duet": false,
     "duet_partners": [],
     "changba_url": "https://changba.com/s/9NyXvf-ohehOpcU195o9rA",
-    "status": "external",
+    "status": "playable",
     "local_audio": null,
     "local_cover": null,
-    "featured_comments": [],
-    "collection": "archive"
+    "featured_comments": [
+      {
+        "nickname": "HY龟",
+        "content": "转发歌曲：正",
+        "time": "2018-08-12"
+      },
+      {
+        "nickname": "一🍝面",
+        "content": "😍超喜欢你的声音。就是喜欢 谁也别阻止我",
+        "time": "2018-03-15"
+      },
+      {
+        "nickname": "蟋蟀她哥",
+        "content": "声音像容祖儿",
+        "time": "2017-12-07"
+      }
+    ],
+    "collection": "archive",
+    "file_size_bytes": 1657461,
+    "audio_filename": "435_痛爱_9NyXvf.mp3",
+    "pack_id": 6,
+    "audio_url": "https://tracy-goodsongsinger-pack-6.pages.dev/audio/435_痛爱_9NyXvf.mp3",
+    "cover_filename": "9NyXvf-ohehOpcU195o9rA.jpg",
+    "pack_cover_url": "https://tracy-goodsongsinger-pack-6.pages.dev/covers/9NyXvf-ohehOpcU195o9rA.jpg"
   },
   {
     "index": 436,
